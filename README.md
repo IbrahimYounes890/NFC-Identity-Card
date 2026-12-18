@@ -27,10 +27,8 @@ Designed fully, fabricating in the future.
 
 ## Bill of Materials (BOM)
 
+Ordered from JLCPCB
 
-
-  
-## Repository contents
-
-- `PCB/` - KiCad source files and fabrication exports
-- `Firmware/` - Arduino IDE starter sketch
+* **Parts Subtotal:** $18.94
+* **Tax & Shipping:** $10.40
+* **Total Estimated Cost:** **$28.34**
